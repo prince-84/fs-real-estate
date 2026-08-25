@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Services | FS Real Estate Advisory</title>
+<meta name="description" content="Property acquisition, investment advisory, Golden Visa, off-plan, mortgage, property management, snagging and legal advisory — everything you need for Dubai real estate, in one place.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/css/intlTelInput.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="wrap nav-in">
+    <a href="index.html" class="logo">
+      <img src="images/Logo.png" alt="FS Real Estate Advisory" class="logo-img">
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html" class="active">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button type="button" class="btn btn-dark nav-cta" onclick="openModal()">Book a Consultation</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- ================= PAGE HEADER ================= -->
+<header class="page-header">
+  <div class="wrap">
+    <div class="eyebrow">Our Services</div>
+    <h1>One Advisor, Every Step</h1>
+    <p>From your first search to handover, snagging and beyond — eight services covering everything you need to buy, invest and hold Dubai real estate with confidence.</p>
+  </div>
+</header>
+
+<!-- ================= SERVICES GRID ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="services-grid">
+
+      <div class="service-card" id="acquisition">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+        <h3>Property Acquisition Advisory</h3>
+        <p>Independent guidance to find and secure the right property in the right community — comparing every option against your budget, lifestyle and long-term goals before you commit.</p>
+        <ul>
+          <li>Shortlist of communities matched to your criteria</li>
+          <li>Side-by-side comparison of price, layout and value</li>
+          <li>Negotiation and booking support from offer to contract</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Property Acquisition Advisory')">Enquire About This Service</button>
+      </div>
+
+      <div class="service-card" id="portfolio">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div>
+        <h3>Investment &amp; Portfolio Advisory</h3>
+        <p>Yield analysis, capital appreciation forecasting and portfolio-level strategy for investors building — or growing — a rental income position in Dubai.</p>
+        <ul>
+          <li>Rental yield and ROI comparison across communities</li>
+          <li>Portfolio diversification and risk guidance</li>
+          <li>Exit strategy planning for future resale</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Investment & Portfolio Advisory')">Enquire About This Service</button>
+      </div>
+
+      <div class="service-card" id="golden-visa">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.4 1.7-2 3-2s2.4.6 3 2M15 9h4M15 13h4"/></svg></div>
+        <h3>Golden Visa Advisory</h3>
+        <p>End-to-end guidance on qualifying for and applying for the UAE's 10-year Golden Visa through property investment, for you and your family.</p>
+        <ul>
+          <li>Eligibility assessment against the AED 2M threshold</li>
+          <li>Application document preparation</li>
+          <li>Coordination with immigration authorities</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Golden Visa Advisory')">Enquire About This Service</button>
+      </div>
+
+      <div class="service-card" id="off-plan">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="4" y="8" width="7" height="13"/><rect x="13" y="3" width="7" height="18"/><path d="M7 12h1M7 15h1M16 7h1M16 11h1M16 15h1"/></svg></div>
+        <h3>Off-Plan Advisory</h3>
+        <p>Comparing off-plan launches on payment plan structure, developer track record and projected value at handover — before you deploy capital.</p>
+        <ul>
+          <li>Payment plan and construction milestone review</li>
+          <li>Launch price vs. projected handover value analysis</li>
+          <li>Developer delivery track record check</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Off-Plan Advisory')">Enquire About This Service</button>
+      </div>
+
+      <div class="service-card" id="mortgage">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8M16 8l-8 8"/></svg></div>
+        <h3>Mortgage Advisory</h3>
+        <p>Structuring financing for both UAE residents and overseas buyers, including lender comparison, pre-approval support and rate negotiation.</p>
+        <ul>
+          <li>Lender and rate comparison across UAE banks</li>
+          <li>Pre-approval support for residents and non-residents</li>
+          <li>Guidance on combining mortgages with developer payment plans</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Mortgage Advisory')">Enquire About This Service</button>
+      </div>
+
+      <div class="service-card" id="property-management">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="8" cy="15" r="3"/><path d="M10.5 12.5L20 3M16 7l3 3M13 10l2 2"/></svg></div>
+        <h3>Property Management</h3>
+        <p>Referral and oversight of vetted property management partners who handle tenants, maintenance and rent collection — so your asset runs itself.</p>
+        <ul>
+          <li>Tenant sourcing and screening</li>
+          <li>Rent collection and maintenance coordination</li>
+          <li>Regular performance reporting for overseas owners</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Property Management')">Enquire About This Service</button>
+      </div>
+
+      <div class="service-card" id="snagging">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/><path d="M7 10l2 2 4-4"/></svg></div>
+        <h3>Snagging &amp; Handover Inspection</h3>
+        <p>An independent inspection of your unit at handover to catch defects and unfinished work before you accept the keys — protecting your investment from day one.</p>
+        <ul>
+          <li>Full unit inspection against developer specification</li>
+          <li>Defect list submitted directly to the developer</li>
+          <li>Re-inspection support until issues are resolved</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Snagging & Handover Inspection')">Enquire About This Service</button>
+      </div>
+
+      <div class="service-card" id="legal">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></svg></div>
+        <h3>Real Estate Legal Advisory</h3>
+        <p>Guidance on contracts, title transfer and regulatory compliance, connecting you with trusted legal partners for every stage of your purchase.</p>
+        <ul>
+          <li>Sale and purchase agreement review</li>
+          <li>Title transfer and DLD/RERA compliance guidance</li>
+          <li>Referral to independent legal counsel when needed</li>
+        </ul>
+        <button type="button" class="btn btn-gold" onclick="enquireService('Real Estate Legal Advisory')">Enquire About This Service</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLOSING CTA ================= -->
+<section class="guide" id="get-started">
+  <div class="wrap" style="text-align:center;padding:64px 0">
+    <div class="eyebrow" style="justify-content:center;display:flex">Not Sure Where to Start?</div>
+    <h2 style="margin-bottom:14px">Book a Free Consultation</h2>
+    <p style="color:#4a4a44;max-width:520px;margin:0 auto 28px">Tell us your goal and we'll tell you exactly which services apply — no pressure, no obligation.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <button type="button" class="btn btn-gold" onclick="openModal()">Book a Free Consultation</button>
+      <a href="contact.html" class="btn btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-mark">FS</div>
+          <div class="logo-text" style="color:#fff">FS REAL ESTATE<span>ADVISORY</span></div>
+        </a>
+        <p>Most agents sell.<br>We advise.</p>
+        <p style="margin-top:10px">FS Real Estate Advisory is an independent real estate advisory firm, offering advisory-first guidance across Dubai's leading developers.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="services.html#acquisition">Property Acquisition Advisory</a></li>
+          <li><a href="services.html#portfolio">Investment &amp; Portfolio Advisory</a></li>
+          <li><a href="services.html#golden-visa">Golden Visa Advisory</a></li>
+          <li><a href="services.html#off-plan">Off-Plan Advisory</a></li>
+          <li><a href="services.html#mortgage">Mortgage Advisory</a></li>
+          <li><a href="services.html#property-management">Property Management</a></li>
+          <li><a href="services.html#snagging">Snagging &amp; Handover Inspection</a></li>
+          <li><a href="services.html#legal">Real Estate Legal Advisory</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a href="tel:+971524474422"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> +971 52 447 4422</a></li>
+          <li><a href="mailto:faraz@fsrealestate.ae"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> faraz@fsrealestate.ae</a></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Dubai, UAE</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 FS Advisory for Real Estate L.L.C. (trading as FS Real Estate Advisory). All rights reserved.<br>DED License No: 1589638</div>
+      <div><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html">Terms &amp; Conditions</a> &nbsp;|&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;|&nbsp; <a href="cookie-policy.html">Cookie Policy</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- sticky mobile CTA -->
+<div class="sticky-cta">
+  <button type="button" class="btn btn-gold" onclick="openModal()">Book Consultation</button>
+  <a href="https://wa.me/971524474422" class="btn btn-wa" style="border-color:#fff;color:#fff"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3z"/><path d="M8.8 9.2c.3-.8.9-.8 1.2-.2l.6 1.2c.2.4-.1.8-.4 1.1-.2.2.6 1.5 1.7 2.2 1 .6 1.4.5 1.6.2.3-.3.6-.7 1-.5l1.3.6c.6.3.5 1-.2 1.5-2.6 2-8.3-3.5-6.8-6.1z"/></svg> WhatsApp</a>
+</div>
+
+<!-- ================= ENQUIRE MODAL ================= -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-card lead-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3 id="modalTitle">Book a Free Consultation</h3>
+    <p>Takes 20 seconds. We'll call you back the same day.</p>
+    <form id="modalLeadForm" novalidate>
+      <div class="field"><input type="text" name="name" placeholder="Full Name" required autocomplete="name"></div>
+      <div class="field"><input type="tel" name="phone" placeholder="Phone / WhatsApp Number" required autocomplete="tel"></div>
+      <div class="field"><input type="email" name="email" placeholder="Email Address" required autocomplete="email"></div>
+      <div class="field">
+        <select name="service" id="modalServiceSelect" required>
+          <option value="" selected disabled>Service Interested In</option>
+          <option>Property Acquisition Advisory</option>
+          <option>Investment &amp; Portfolio Advisory</option>
+          <option>Golden Visa Advisory</option>
+          <option>Off-Plan Advisory</option>
+          <option>Mortgage Advisory</option>
+          <option>Property Management</option>
+          <option>Snagging &amp; Handover Inspection</option>
+          <option>Real Estate Legal Advisory</option>
+          <option>Not sure yet — help me choose</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-gold">Request a Callback</button>    </form>
+    <div class="secure"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> 100% Secure. Your information is safe with us.</div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/js/intlTelInput.min.js"></script>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

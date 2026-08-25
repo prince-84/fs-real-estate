@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | FS Real Estate Advisory</title>
+<meta name="description" content="FS Real Estate Advisory is an advisory-first Dubai property firm helping families and investors compare every option before they commit. Meet the team behind it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/css/intlTelInput.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="wrap nav-in">
+    <a href="index.html" class="logo">
+      <img src="images/Logo.png" alt="FS Real Estate Advisory" class="logo-img">
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button type="button" class="btn btn-dark nav-cta" onclick="openModal()">Book a Consultation</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- ================= PAGE HEADER ================= -->
+<header class="page-header">
+  <div class="wrap">
+    <div class="eyebrow">About Us</div>
+    <h1>Advisory First. Always.</h1>
+    <p>A Dubai property advisory built on one belief — you should never buy a home, or an investment, without seeing every option compared honestly first.</p>
+  </div>
+</header>
+
+<!-- ================= ABOUT / FOUNDER ================= -->
+<section class="about" id="founder">
+  <div class="wrap about-in">
+    <div class="about-photo"><img src="images/ceo.jpeg" alt="Faraz, Founder of FS Real Estate Advisory"></div>
+    <div>
+      <div class="eyebrow">About Faraz</div>
+      <h2>Why We Exist</h2>
+      <p>I founded FS Real Estate Advisory with a simple belief — a property is more than a transaction. Whether it's the home your family will grow up in or the asset that funds your future, the decision deserves honest numbers and every option laid out side by side.</p>
+      <p>My team and I compare Emaar's communities on the things that actually matter — lifestyle fit, budget, payment plans, rental yield and long-term value — and give you a straight recommendation. Not a single-project sales pitch.</p>
+      <div class="about-stats">
+        <div class="as"><b>Dubai Expertise</b><small>Hands-on local market<br>knowledge</small></div>
+        <div class="as"><b>Families &amp; Investors</b><small>Both guided with<br>equal care</small></div>
+        <div class="as"><b>Client-First</b><small>Always advisory,<br>never pushy</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VALUES ================= -->
+<section class="section" id="values">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">How We Work</div>
+      <h2>What "Advisory First" Actually Means</h2>
+      <p>Four principles that shape every conversation we have with a client.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5L16.5 21 15 13.5"/></svg></div>
+        <b>We Compare, You Decide</b>
+        <p>We're not tied to a single project. Every recommendation is weighed against every other Emaar option first.</p>
+      </div>
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <b>No Sales Pressure</b>
+        <p>Our service is free — Emaar pays our commission directly. There's no reason to push you toward any one unit.</p>
+      </div>
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div>
+        <b>Numbers Over Hype</b>
+        <p>Real payment plans, real yield ranges, real costs — not just renders and launch-day excitement.</p>
+      </div>
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <b>Support Beyond Handover</b>
+        <p>Snagging inspections, property management referrals, resale guidance — we don't disappear after you sign.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY EMAAR ================= -->
+<section class="section why-emaar" id="why-emaar">
+  <div class="wrap">
+    <div class="eyebrow">Who We Work With</div>
+    <h2 style="font-size:clamp(26px,3vw,36px);margin-bottom:16px">Why We Only Advise on Emaar</h2>
+    <p class="we-lead">Emaar is the developer behind Burj Khalifa, Dubai Mall and Dubai's most established communities. We chose to specialize here because a track record this strong removes the biggest risk in any property decision: will it actually get built?</p>
+    <div class="stat-grid">
+      <div class="stat-box">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+        <b>129,100+</b><small>Residential units delivered in Dubai and worldwide</small>
+      </div>
+      <div class="stat-box">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="4" y="8" width="7" height="13"/><rect x="13" y="3" width="7" height="18"/><path d="M7 12h1M7 15h1M16 7h1M16 11h1M16 15h1"/></svg></div>
+        <b>AED 80.4B</b><small>Record property sales in 2025</small>
+      </div>
+      <div class="stat-box">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div>
+        <b>600M sq.ft</b><small>Land bank across the UAE and key markets</small>
+      </div>
+      <div class="stat-box">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 5.7 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.7-4-9s1.5-6.3 4-9z"/></svg></div>
+        <b>12+ Countries</b><small>Global market presence and buyer base</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="section process" id="process">
+  <div class="wrap">
+    <h2>How We Work With You</h2>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><b>Understand Your Goals</b><p>Lifestyle or yield, budget, timeline — we start by listening.</p></div>
+      <div class="step"><div class="step-num">02</div><b>Compare Every Option</b><p>We shortlist the Emaar communities that actually fit.</p></div>
+      <div class="step"><div class="step-num">03</div><b>Review the Numbers</b><p>Price, payment plan, projected returns — no surprises.</p></div>
+      <div class="step"><div class="step-num">04</div><b>Support Beyond Handover</b><p>Snagging, management referrals and resale guidance.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLOSING CTA ================= -->
+<section class="guide" id="get-started">
+  <div class="wrap" style="text-align:center;padding:64px 0">
+    <div class="eyebrow" style="justify-content:center;display:flex">Let's Talk</div>
+    <h2 style="margin-bottom:14px">Ready to Get Advice You Can Trust?</h2>
+    <p style="color:#4a4a44;max-width:520px;margin:0 auto 28px">A free, no-pressure consultation with our team — whichever path you're on.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <button type="button" class="btn btn-gold" onclick="openModal()">Book a Free Consultation</button>
+      <a href="services.html" class="btn btn-outline">See Our Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-mark">FS</div>
+          <div class="logo-text" style="color:#fff">FS REAL ESTATE<span>ADVISORY</span></div>
+        </a>
+        <p>Most agents sell.<br>We advise.</p>
+        <p style="margin-top:10px">FS Real Estate Advisory is an independent real estate advisory firm, offering advisory-first guidance across Dubai's leading developers.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="services.html#acquisition">Property Acquisition Advisory</a></li>
+          <li><a href="services.html#portfolio">Investment &amp; Portfolio Advisory</a></li>
+          <li><a href="services.html#golden-visa">Golden Visa Advisory</a></li>
+          <li><a href="services.html#off-plan">Off-Plan Advisory</a></li>
+          <li><a href="services.html#mortgage">Mortgage Advisory</a></li>
+          <li><a href="services.html#property-management">Property Management</a></li>
+          <li><a href="services.html#snagging">Snagging &amp; Handover Inspection</a></li>
+          <li><a href="services.html#legal">Real Estate Legal Advisory</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a href="tel:+971524474422"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> +971 52 447 4422</a></li>
+          <li><a href="mailto:faraz@fsrealestate.ae"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> faraz@fsrealestate.ae</a></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Dubai, UAE</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 FS Advisory for Real Estate L.L.C. (trading as FS Real Estate Advisory). All rights reserved.<br>DED License No: 1589638</div>
+      <div><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html">Terms &amp; Conditions</a> &nbsp;|&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;|&nbsp; <a href="cookie-policy.html">Cookie Policy</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- sticky mobile CTA -->
+<div class="sticky-cta">
+  <button type="button" class="btn btn-gold" onclick="openModal()">Book Consultation</button>
+  <a href="https://wa.me/971524474422" class="btn btn-wa" style="border-color:#fff;color:#fff"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3z"/><path d="M8.8 9.2c.3-.8.9-.8 1.2-.2l.6 1.2c.2.4-.1.8-.4 1.1-.2.2.6 1.5 1.7 2.2 1 .6 1.4.5 1.6.2.3-.3.6-.7 1-.5l1.3.6c.6.3.5 1-.2 1.5-2.6 2-8.3-3.5-6.8-6.1z"/></svg> WhatsApp</a>
+</div>
+
+<!-- ================= ENQUIRE MODAL ================= -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-card lead-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3 id="modalTitle">Book a Free Consultation</h3>
+    <p>Takes 20 seconds. We'll call you back the same day.</p>
+    <form id="modalLeadForm" novalidate>
+      <div class="field"><input type="text" name="name" placeholder="Full Name" required autocomplete="name"></div>
+      <div class="field"><input type="tel" name="phone" placeholder="Phone / WhatsApp Number" required autocomplete="tel"></div>
+      <div class="field"><input type="email" name="email" placeholder="Email Address" required autocomplete="email"></div>
+      <div class="field">
+        <select name="service" id="modalServiceSelect" required>
+          <option value="" selected disabled>Service Interested In</option>
+          <option>Property Acquisition Advisory</option>
+          <option>Investment &amp; Portfolio Advisory</option>
+          <option>Golden Visa Advisory</option>
+          <option>Off-Plan Advisory</option>
+          <option>Mortgage Advisory</option>
+          <option>Property Management</option>
+          <option>Snagging &amp; Handover Inspection</option>
+          <option>Real Estate Legal Advisory</option>
+          <option>Not sure yet — help me choose</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-gold">Request a Callback</button>    </form>
+    <div class="secure"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> 100% Secure. Your information is safe with us.</div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/js/intlTelInput.min.js"></script>
+<script type="module" src="/main.js"></script>
+</body>
+</html>

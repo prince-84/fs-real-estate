@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FS Real Estate Advisory | Dubai Property Advisors for Families &amp; Investors</title>
+<meta name="description" content="Independent, advisory-first guidance on Dubai real estate — whether you're choosing a family home or building a rental portfolio. We compare across developers. Book a free consultation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/css/intlTelInput.css">
+</head>
+<body>
+
+<!-- ================= NAV ================= -->
+<nav>
+  <div class="wrap nav-in">
+    <a href="index.html" class="logo">
+      <img src="images/Logo.png" alt="FS Real Estate Advisory" class="logo-img">
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <button type="button" class="btn btn-dark nav-cta" onclick="openModal()">Book a Consultation</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="top">
+  <div class="wrap hero-in">
+    <div>
+      <div class="eyebrow">Advisory First. Always.</div>
+      <h1>Your Trusted Partner in <em>Dubai Real Estate</em></h1>
+      <p class="hero-sub">Whether you're searching for the right family home or building a rental portfolio, we compare options across Dubai's top developers on the numbers that matter — so you make the right decision, not just the next available one.</p>
+      <div class="hero-ctas">
+        <a href="services.html" class="btn btn-gold">Explore Our Services</a>
+        <a href="about.html" class="btn btn-outline">About Us</a>
+      </div>
+    </div>
+
+    <div class="lead-card">
+      <h3>Tell Us What You're Looking For</h3>
+      <p>Takes 20 seconds. We'll call you back the same day.</p>
+      <form id="heroLeadForm" novalidate>
+        <div class="field"><input type="text" name="name" placeholder="Full Name" required autocomplete="name"></div>
+        <div class="field"><input type="tel" name="phone" placeholder="Phone / WhatsApp Number" required autocomplete="tel"></div>
+        <div class="field"><input type="email" name="email" placeholder="Email Address" required autocomplete="email"></div>
+        <div class="field">
+          <select name="intent" required>
+            <option value="" selected disabled>I'm Looking to...</option>
+            <option>Buy a Home</option>
+            <option>Invest in Property</option>
+            <option>Not sure yet — help me choose</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-gold">Get Started</button>
+      </form>
+      <div class="secure"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> 100% Secure. Your information is safe with us.</div>
+    </div>
+  </div>
+</header>
+
+<!-- ================= TRUST BAR ================= -->
+<div class="trust">
+  <div class="wrap trust-in">
+    <div class="t-item"><div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5L16.5 21 15 13.5"/></svg></div><div><b>Advisory First</b><small>We compare. You decide.</small></div></div>
+    <div class="t-item"><div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><div><b>Dubai Market Expertise</b><small>Deep, hands-on knowledge of the local market</small></div></div>
+    <div class="t-item"><div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-5.5 6.5-5.5s6.5 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5c2.8 0 4.5 1.8 4.5 4"/></svg></div><div><b>Families &amp; Investors</b><small>Trusted for both home purchases and investment</small></div></div>
+    <div class="t-item"><div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg></div><div><b>Client-Led Approach</b><small>Your goals. Our guidance. No sales pressure.</small></div></div>
+  </div>
+</div>
+
+<!-- ================= SERVICES TEASER ================= -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">How We Help</div>
+      <h2>Our Services</h2>
+      <p>From your first search to handover and beyond — one advisor, every step.</p>
+    </div>
+    <div class="svc-teaser-grid">
+      <a class="svc-teaser" href="services.html#acquisition">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+        <b>Property Acquisition Advisory</b><small>Finding and securing the right asset</small>
+      </a>
+      <a class="svc-teaser" href="services.html#portfolio">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div>
+        <b>Investment &amp; Portfolio Advisory</b><small>Yield strategy and portfolio growth</small>
+      </a>
+      <a class="svc-teaser" href="services.html#golden-visa">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.4 1.7-2 3-2s2.4.6 3 2M15 9h4M15 13h4"/></svg></div>
+        <b>Golden Visa Advisory</b><small>10-year residency through property</small>
+      </a>
+      <a class="svc-teaser" href="services.html#off-plan">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="4" y="8" width="7" height="13"/><rect x="13" y="3" width="7" height="18"/><path d="M7 12h1M7 15h1M16 7h1M16 11h1M16 15h1"/></svg></div>
+        <b>Off-Plan Advisory</b><small>Comparing launches before you commit</small>
+      </a>
+      <a class="svc-teaser" href="services.html#mortgage">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8M16 8l-8 8"/></svg></div>
+        <b>Mortgage Advisory</b><small>Financing for residents &amp; overseas buyers</small>
+      </a>
+      <a class="svc-teaser" href="services.html#property-management">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="8" cy="15" r="3"/><path d="M10.5 12.5L20 3M16 7l3 3M13 10l2 2"/></svg></div>
+        <b>Property Management</b><small>Tenants, maintenance &amp; rent, handled</small>
+      </a>
+      <a class="svc-teaser" href="services.html#snagging">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L20 20"/><path d="M7 10l2 2 4-4"/></svg></div>
+        <b>Snagging &amp; Handover Inspection</b><small>Catching defects before you accept keys</small>
+      </a>
+      <a class="svc-teaser" href="services.html#legal">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></svg></div>
+        <b>Real Estate Legal Advisory</b><small>Contracts, title transfer &amp; compliance</small>
+      </a>
+    </div>
+    <div style="text-align:center;margin-top:36px">
+      <a href="services.html" class="btn btn-outline">View All Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY CHOOSE US ================= -->
+<section class="section" id="why-us" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Why Choose Us</div>
+      <h2>Advisory First — Not Just Another Agent</h2>
+      <p>Four principles that shape every conversation we have with a client.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5L16.5 21 15 13.5"/></svg></div>
+        <b>We Compare, You Decide</b>
+        <p>We're not tied to a single developer or project. Every recommendation is weighed against every other option first.</p>
+      </div>
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <b>No Sales Pressure</b>
+        <p>Our advisory service is free — the developer pays our commission directly. There's no reason to push you toward any one unit.</p>
+      </div>
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div>
+        <b>Numbers Over Hype</b>
+        <p>Real payment plans, real yield ranges, real costs — not just renders and launch-day excitement.</p>
+      </div>
+      <div class="value-card">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <b>Support Beyond Handover</b>
+        <p>Snagging inspections, property management referrals, resale guidance — we don't disappear after you sign.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY DUBAI ================= -->
+<section class="section why-dubai" id="why-dubai">
+  <div class="wrap">
+    <div class="eyebrow">The Bigger Picture</div>
+    <h2 style="font-size:clamp(26px,3vw,36px);margin-bottom:14px">Why Buy or Invest in Dubai?</h2>
+    <p class="we-lead">Beyond any single property, Dubai's market itself is a big part of the appeal — for homeowners and investors alike.</p>
+    <div class="wd-grid">
+      <div class="wd-item">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8M16 8l-8 8"/></svg></div>
+        <b>No Personal Income Tax</b>
+        <p>Rental income and capital gains aren't taxed for individuals in the UAE — what you earn is what you keep.</p>
+      </div>
+      <div class="wd-item">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.4 1.7-2 3-2s2.4.6 3 2M15 9h4M15 13h4"/></svg></div>
+        <b>Golden Visa Eligibility</b>
+        <p>Property investment above a set threshold can qualify you for long-term UAE residency, for you and your family.</p>
+      </div>
+      <div class="wd-item">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <b>Safe &amp; Well-Regulated</b>
+        <p>A RERA-regulated property market and a city known for its safety — protecting both buyers and tenants.</p>
+      </div>
+      <div class="wd-item">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 4 5.7 4 9s-1.5 6.3-4 9c-2.5-2.7-4-5.7-4-9s1.5-6.3 4-9z"/></svg></div>
+        <b>Strong Global Demand</b>
+        <p>Dubai continues to attract residents and investors from around the world, supporting long-term property demand.</p>
+      </div>
+      <div class="wd-item">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M12 4L2 9l10 5 10-5-10-5z"/><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5"/></svg></div>
+        <b>Freehold Ownership</b>
+        <p>Foreign buyers can own property outright in Dubai's designated freehold zones, with full title and resale rights.</p>
+      </div>
+      <div class="wd-item">
+        <div class="t-icon"><svg class="ic ic-lg" viewBox="0 0 24 24"><path d="M3 17l5-5 4 4 8-9"/><path d="M15 7h5v5"/></svg></div>
+        <b>A Growing City</b>
+        <p>New infrastructure, transport links and master communities keep expanding what Dubai has to offer residents and tenants.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW IT WORKS ================= -->
+<section class="section process" id="process" style="border-top:1px solid var(--line)">
+  <div class="wrap">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><b>Understand Your Goals</b><p>Lifestyle or investment, budget, timeline — we start by listening.</p></div>
+      <div class="step"><div class="step-num">02</div><b>Compare Every Option</b><p>We shortlist properties and developers that actually fit.</p></div>
+      <div class="step"><div class="step-num">03</div><b>Review the Numbers</b><p>Price, payment plan and projected returns — no surprises.</p></div>
+      <div class="step"><div class="step-num">04</div><b>Support Beyond Handover</b><p>Snagging, management referrals and resale guidance.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section reviews" id="reviews">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Client Stories</div>
+      <h2>Families and Investors, Both Well Served</h2>
+    </div>
+    <div class="rev-grid">
+      <div class="rev-card">
+        <div class="stars">★★★★★</div>
+        <p>"The team helped us find the right home for our family. They explained everything clearly and made the whole process easy. We are very happy with our new home."</p>
+        <div class="rev-who"><b>Ayesha Khan</b><small>Bought in The Valley · 2026</small></div>
+      </div>
+      <div class="rev-card">
+        <div class="stars">★★★★★</div>
+        <p>"I had a great experience from start to finish. They answered all my questions and never pushed me to buy. I found the perfect property with their help."</p>
+        <div class="rev-who"><b>David Wilson</b><small>Bought in Dubai Hills Estate · 2026</small></div>
+      </div>
+      <div class="rev-card">
+        <div class="stars">★★★★★</div>
+        <p>"I bought my property while living in India. The team kept me updated and handled everything professionally. The process was simple and smooth."</p>
+        <div class="rev-who"><b>Rajesh Sharma</b><small>Bought in Emaar South · 2026</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CLOSING CTA ================= -->
+<section class="guide" id="get-started">
+  <div class="wrap" style="text-align:center;padding:64px 0">
+    <div class="eyebrow" style="justify-content:center;display:flex">Ready When You Are</div>
+    <h2 style="margin-bottom:14px">Let's Find the Right Fit for You</h2>
+    <p style="color:#4a4a44;max-width:520px;margin:0 auto 28px">Free, no-pressure consultation — whether you're buying your next home or your next investment.</p>
+    <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+      <button type="button" class="btn btn-gold" onclick="openModal()">Book a Free Consultation</button>
+      <a href="contact.html" class="btn btn-outline">Contact Us</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <div class="logo-mark">FS</div>
+          <div class="logo-text" style="color:#fff">FS REAL ESTATE<span>ADVISORY</span></div>
+        </a>
+        <p>Most agents sell.<br>We advise.</p>
+        <p style="margin-top:10px">FS Real Estate Advisory is an independent real estate advisory firm, offering advisory-first guidance across Dubai's leading developers.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="services.html#acquisition">Property Acquisition Advisory</a></li>
+          <li><a href="services.html#portfolio">Investment &amp; Portfolio Advisory</a></li>
+          <li><a href="services.html#golden-visa">Golden Visa Advisory</a></li>
+          <li><a href="services.html#off-plan">Off-Plan Advisory</a></li>
+          <li><a href="services.html#mortgage">Mortgage Advisory</a></li>
+          <li><a href="services.html#property-management">Property Management</a></li>
+          <li><a href="services.html#snagging">Snagging &amp; Handover Inspection</a></li>
+          <li><a href="services.html#legal">Real Estate Legal Advisory</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a href="tel:+971524474422"><svg class="ic" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg> +971 52 447 4422</a></li>
+          <li><a href="mailto:faraz@fsrealestate.ae"><svg class="ic" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg> faraz@fsrealestate.ae</a></li>
+          <li><svg class="ic" viewBox="0 0 24 24"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Dubai, UAE</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 FS Advisory for Real Estate L.L.C. (trading as FS Real Estate Advisory). All rights reserved.<br>DED License No: 1589638</div>
+      <div><a href="privacy.html">Privacy Policy</a> &nbsp;|&nbsp; <a href="terms.html">Terms &amp; Conditions</a> &nbsp;|&nbsp; <a href="disclaimer.html">Disclaimer</a> &nbsp;|&nbsp; <a href="cookie-policy.html">Cookie Policy</a></div>
+    </div>
+  </div>
+</footer>
+
+<!-- sticky mobile CTA -->
+<div class="sticky-cta">
+  <button type="button" class="btn btn-gold" onclick="openModal()">Book Consultation</button>
+  <a href="https://wa.me/971524474422?text=Hi%2C%20I%27d%20like%20to%20speak%20to%20an%20advisor%20about%20buying%20a%20home%20or%20investing%20in%20Dubai%20property" class="btn btn-wa" style="border-color:#fff;color:#fff"><svg class="ic" viewBox="0 0 24 24"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3z"/><path d="M8.8 9.2c.3-.8.9-.8 1.2-.2l.6 1.2c.2.4-.1.8-.4 1.1-.2.2.6 1.5 1.7 2.2 1 .6 1.4.5 1.6.2.3-.3.6-.7 1-.5l1.3.6c.6.3.5 1-.2 1.5-2.6 2-8.3-3.5-6.8-6.1z"/></svg> WhatsApp</a>
+</div>
+
+<!-- ================= ENQUIRE MODAL ================= -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-card lead-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button type="button" class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+    <h3 id="modalTitle">Book a Free Consultation</h3>
+    <p>Takes 20 seconds. We'll call you back the same day.</p>
+    <form id="modalLeadForm" novalidate>
+      <div class="field"><input type="text" name="name" placeholder="Full Name" required autocomplete="name"></div>
+      <div class="field"><input type="tel" name="phone" placeholder="Phone / WhatsApp Number" required autocomplete="tel"></div>
+      <div class="field"><input type="email" name="email" placeholder="Email Address" required autocomplete="email"></div>
+      <div class="field">
+        <select name="service" id="modalServiceSelect" required>
+          <option value="" selected disabled>Service Interested In</option>
+          <option>Property Acquisition Advisory</option>
+          <option>Investment &amp; Portfolio Advisory</option>
+          <option>Golden Visa Advisory</option>
+          <option>Off-Plan Advisory</option>
+          <option>Mortgage Advisory</option>
+          <option>Property Management</option>
+          <option>Snagging &amp; Handover Inspection</option>
+          <option>Real Estate Legal Advisory</option>
+          <option>Not sure yet — help me choose</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-gold">Request a Callback</button>    </form>
+    <div class="secure"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg> 100% Secure. Your information is safe with us.</div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@23.0.4/build/js/intlTelInput.min.js"></script>
+<script type="module" src="/main.js"></script>
+</body>
+</html>
